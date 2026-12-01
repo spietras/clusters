@@ -41,6 +41,7 @@ spec:
             - https://jasmine.k8s.spietras.dev/auth/callback
             - https://lotus.k8s.spietras.dev/auth/callback
             - https://magnolia.k8s.spietras.dev/auth/callback
+            - https://peony.k8s.spietras.dev/auth/callback
             - https://poppy.k8s.spietras.dev/auth/callback
             - https://sunflower.k8s.spietras.dev/auth/callback
             - https://tulip.k8s.spietras.dev/auth/callback
