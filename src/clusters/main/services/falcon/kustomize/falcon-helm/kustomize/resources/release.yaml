@@ -35,6 +35,7 @@ spec:
           - https://jasmine.k8s.spietras.dev
           - https://lotus.k8s.spietras.dev
           - https://magnolia.k8s.spietras.dev
+          - https://peony.k8s.spietras.dev
           - https://poppy.k8s.spietras.dev
           - https://sunflower.k8s.spietras.dev
           - https://tulip.k8s.spietras.dev
